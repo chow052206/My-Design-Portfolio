@@ -1,0 +1,75 @@
+.grades-cover{background:linear-gradient(128deg,#fce4e4,#efb0c0)}
+.grade-art{position:absolute;inset:0}
+.report-paper{position:absolute;left:14%;top:12%;background:#fffef8;box-shadow:0 2cqw 5cqw #522c4840;width:55%;height:94%;transform:rotate(-7deg);padding:5cqw;color:#182747}
+.report-paper b{font-size:4.5cqw;letter-spacing:-.06em}
+.report-paper span{display:flex;justify-content:space-between;border-bottom:.23cqw solid #bfc6d1;font:400 2.7cqw/2.4 var(--mono);width:84%}
+.report-paper em{font-style:normal}
+.report-paper i{position:absolute;top:4cqw;right:6cqw;font:700 8.6cqw/1 Note,cursive;border:.54cqw solid;width:10cqw;text-align:center;border-radius:55% 48% 62% 46%;transform:rotate(12deg);color:#c53b42}
+.pocket-calc{position:absolute;right:12%;top:12%;width:30%;transform:rotate(10deg);background:linear-gradient(135deg,#354664,#122340);padding:2.55cqw;box-shadow:inset 0 .42cqw .2cqw #657188,0 .9cqw #111b30,1.2cqw 2.6cqw 4cqw #301d4555;border-radius:2.8cqw}
+.pocket-calc samp{display:block;text-align:right;background:#d2e5d6;color:#202d32;box-shadow:inset .2cqw .6cqw 1cqw #23463047;border-radius:.7cqw;padding:.75cqw 1.2cqw;margin-bottom:2.7cqw;font:400 5.6cqw/1.2 var(--mono)}
+.pocket-calc .keys{display:grid;grid-template-columns:repeat(4,1fr);gap:1.25cqw 1cqw}
+.pocket-calc .keys b{background:#eff0fa;color:#233451;border-radius:.75cqw;font:700 3cqw/1.68 DM,sans-serif;text-align:center;box-shadow:0 .45cqw #acb5c9}
+.pocket-calc .keys b:nth-child(4n){background:#b6d6fd}
+.pocket-calc .keys b:nth-child(15){background:#ffb455;box-shadow:0 .45cqw #df8245}
+@media(max-width:414px){
+ .folder-tabs [data-filter=automation] span{display:none}
+ .archive .folder-tabs button{padding-inline:.49rem}
+}
+@media(max-width:355px){
+ .archive .folder-tabs button{padding-inline:.37rem}
+ .archive .folder-tabs{padding-inline:.42rem}
+}
+.window[data-project=grades] #details{padding:1.5rem 2rem 2rem}
+.window[data-project=grades] #details h2{margin-bottom:.6rem}
+.window[data-project=grades] #details p{margin:.64rem 0;line-height:1.48}
+.exam{background:white;color:#152947;border:1px solid #aec1db;border-radius:.48rem;box-shadow:0 3px 6px #1629470d;margin:1.2rem 0;overflow:hidden;container-type:inline-size}
+.exam-head,.exam-name,.exam-actions,.exam-actions button,.grade-report,.grade-report>span{display:flex;align-items:center;gap:.8rem}
+.exam-head{background:#e6effc;justify-content:space-between;border-bottom:1px solid #c0cfe1;padding:.4rem 1.05rem}
+.exam-head button{color:#183f88;text-decoration:underline;text-underline-offset:.21rem;font-size:.9rem;font-weight:700;min-height:2.12rem}
+.exam-body{padding:1rem 1.1rem 1.1rem}
+.exam-name{font-weight:700;font-size:.95rem;white-space:nowrap}
+.exam-name input{min-width:0;max-width:17rem;width:100%;font-weight:400}
+.exam input{border:1px solid #a8b8ce;border-radius:.25rem;color:inherit;background:#fbfcfe;padding:.38rem .52rem;line-height:1.2;font-size:1rem;font-variant-numeric:tabular-nums}
+.exam input:focus-visible{outline:2px solid var(--blue);outline-offset:1px}
+.exam .score-hint{margin:1rem 0 .65rem;color:var(--grey);font-size:.92rem}
+.subject-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(5,auto);grid-auto-flow:column;gap:0 1.5rem}
+.subject-entry{display:grid;grid-template-columns:1fr 4.25rem 1.55rem;align-items:center;gap:.48rem;padding:.3rem 0;border-top:1px solid #dce3ee}
+.subject-entry label{font-size:.92rem;line-height:1.25}
+.subject-entry input{width:100%;min-width:0;text-align:center}
+.letter{color:#8894a6;text-align:center;font:400 .94rem var(--mono)}
+.graded .letter{color:#133d8d;background:#e6efff;border-radius:.22rem;line-height:1.65rem}
+.exam input[aria-invalid=true]{border:2px solid #b23232;background:#fff1ee;outline-color:#b23232}
+.subject-entry:has([aria-invalid=true])::after{content:"Enter a number from 0 to 100.";grid-column:1/-1;color:#ac2636;font-size:.84rem}
+.exam-actions{margin-top:.93rem}
+.exam-actions button{font-weight:700;justify-content:center;padding:.55rem 1.32rem;border-radius:.3rem;min-height:2.75rem;background:#244f9c;color:#fff}
+.exam-actions [data-clear]{background:#ecf0f7;color:#264570}
+.exam-actions button:hover{background:#132b5a;color:#fff}
+.grade-report{justify-content:space-between;border-top:1px solid #c0cfe1;background:#eef4ff;padding:.94rem 1.1rem;gap:1rem;flex-wrap:wrap}
+.grade-report:focus{outline:none}
+.grade-report>span{font-size:.9rem;gap:.45rem}
+.grade-report strong{color:#173f8c;font:400 1.35rem/1.2 var(--mono)}
+.exam-student{font-weight:700;overflow-wrap:anywhere}
+.grade-bands{display:grid;grid-template-columns:repeat(6,1fr);margin:1rem 0 1.55rem;border:1px solid #bec9d8}
+.grade-bands span{text-align:center;font:.91rem var(--mono);padding:.56rem .16rem}
+.grade-bands span+span{border-left:1px solid #bec9d8}
+.grade-bands b{display:block;color:var(--blue);font:700 1.14rem/1.55 DM,sans-serif}
+@container(max-width:590px){
+ .subject-fields{display:block}
+ .subject-entry{padding:.4rem 0}
+ .subject-entry input{padding-block:.55rem}
+ .exam-body{padding:.78rem}
+ .exam-head{padding:.44rem .8rem}
+ .exam-name{gap:.45rem;font-size:.88rem}
+ .exam-actions{gap:.55rem}
+ .exam-actions button{flex:1;padding-inline:.5rem}
+ .grade-report{display:grid;grid-template-columns:1fr 1fr;padding:.82rem;gap:.55rem}
+ .grade-report>span{display:block}
+ .grade-report strong{display:block;margin-top:.25rem}
+ .exam-student{grid-column:1/-1}
+}
+@media(max-width:570px){
+ .window[data-project=grades] #details{padding:1.15rem .95rem 2rem}
+ .window[data-project=grades] #details h2{font-size:clamp(1.86rem,8vw,2.25rem)}
+ .window[data-project=grades] #details .meta{font-size:.82rem}
+ .grade-bands span{font-size:.79rem}
+}

@@ -1,0 +1,54 @@
+.cover{display:block;position:relative;overflow:hidden;aspect-ratio:1.64;border-radius:1.35rem;isolation:isolate;container-type:inline-size}
+.cover>span{transition:scale .45s cubic-bezier(.26,.63,.29,.99)}
+.project:hover .cover>span{scale:1.035}
+.enclave{background:linear-gradient(130deg,#e4dfff,#c6c1f5)}
+.phones{display:flex;width:100%;gap:4.2%;justify-content:center;position:absolute;inset:7% 0 auto;transform:rotate(-10deg)}
+.device{border-radius:4.75cqw;aspect-ratio: .475;overflow:hidden;border:1.02cqw solid #17171a;box-shadow:0 0 0 .24cqw #797a82,0 0 0 .42cqw #292833,0 3cqw 5cqw #30255442;position:relative;background:#f7f7f6;width:31.3%}
+.device img{width:100%;position:absolute;top:0}
+.device:after{position:absolute;content:"";border-radius:3cqw;background:#121214;width:28%;height:3.3%;left:36%;top:1.45%}
+.two{transform:translateY(15%)}
+.two img{top:-26%;height:auto}
+#details .quick-access{height:auto;aspect-ratio:488/1014;object-fit:cover;object-position:50% 100%}
+.apcycle{background:linear-gradient(120deg,#e0efff,#bcdafd)}
+.apart,.sheetart{position:absolute;inset:0}
+.apart img{width:57%;position:absolute;right:0;top:50%;transform:translateY(-50%) rotate(6deg)}
+.aptype{position:absolute;top:37%;left:8%;font-weight:700;letter-spacing:-.075em;font-size:8.3cqw;line-height:1;color:#101e41}
+.aptype small{display:block;margin-top:2.1cqw;font:400 2.4cqw/1.3 DM,sans-serif;letter-spacing:-.025em}
+.ride{background:linear-gradient(145deg,#dff6da,#badeba)}
+.browser{width:85%;position:absolute;left:7.5%;top:15%;display:block;background:white;box-shadow:0 2.8cqw 6cqw #28392335;overflow:hidden;border-radius:1.6cqw;transform:rotate(-4deg)}
+.browser i{display:block;height:5cqw;background:#202523;position:relative}
+.browser i:before{content:"";background:#fc8475;position:absolute;top:1.85cqw;left:2cqw;width:1.25cqw;height:1.25cqw;box-shadow:2cqw 0 #ffd380,4cqw 0 #9bde92;border-radius:50%}
+.sheets{background:linear-gradient(145deg,#fff0d4,#ffd29d)}
+.sheetart{display:grid;place-items:center}
+.paper{width:72%;background:#fff;padding:4cqw;transform:rotate(6deg);box-shadow:0 2cqw 5cqw #985d252f;border-radius:2cqw}
+.paperhead{display:flex;align-items:center;gap:2cqw;font-size:3.6cqw;letter-spacing:-.035em;font-weight:700;margin-bottom:2.5cqw}
+.paperhead svg{width:4.8cqw}
+.table{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1px;background:#dce2da;border:1px solid #dce2da}
+.table>*{padding:1.3cqw 1.5cqw;background:white;font-size:2.2cqw}
+.table b{background:#e7f4ec}
+.table em{font-style:normal;color:#078451}
+.table em:nth-of-type(2){color:var(--grey)}
+.code{position:absolute;top:8%;right:7%;background:#2354e6;color:white;border-radius:24%;font:400 6cqw/1 Mono,monospace;padding:5cqw 3cqw;transform:rotate(-10deg);box-shadow:0 2cqw 4cqw #173ba738}
+#details figure{margin-block:1.75rem}
+#details figure>div{display:flex;gap:3%;justify-content:center;background:#eae9fb;padding:4% 2%;border-radius:1rem}
+#details figure>div img{width:29%;align-self:flex-start;box-shadow:0 2px 8px #15173112;border-radius:.5rem}
+#details figure>img{margin:auto;border:1px solid var(--line);border-radius:.6rem}
+#details .styles{background:#e0eeff}
+#details .styles img{width:46%;box-shadow:none}
+figcaption{margin-top:.6rem;font-size:.95rem;color:var(--grey)}
+#details a{color:var(--blue);font-weight:700;text-decoration:underline;text-underline-offset:.3rem}
+
+.record-questions{margin-bottom:1.25rem}
+.record-questions details{border-bottom:1px solid var(--line)}
+.record-questions summary{display:flex;justify-content:space-between;align-items:center;list-style:none;cursor:pointer;gap:1rem;padding-block:.94rem;font-weight:700;font-size:1rem;line-height:1.4}
+.record-questions summary::-webkit-details-marker{display:none}
+.record-questions summary:hover{color:var(--blue)}
+.record-questions .i{width:1.18rem;height:1.18rem;flex:none}
+.record-questions [open] .i{transform:rotate(45deg)}
+#details .record-questions p{margin:0 0 1rem;font-size:1rem}
+@media(max-width:570px){
+ .window[data-project="sheets"] #details{padding:1.1rem 1rem 1.75rem}
+ .window[data-project="sheets"] #details h2{font-size:clamp(1.78rem,8.3vw,2.25rem);margin-bottom:.6rem}
+ .window[data-project="sheets"] #details .meta{font-size:.875rem;text-wrap:balance}
+ .window[data-project="sheets"] #details p{line-height:1.49;margin:.62rem 0}
+}
