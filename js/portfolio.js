@@ -188,7 +188,7 @@ findables.find(a=>a[0]==='about').push('Diploma in ICT Specialism in Software En
 findables.find(a=>a[0]==='grades').push('student marks grading average desktop exam result validation');
 findables.find(a=>a[0]==='sheets').push('Student list automation workflow automation Google Apps Script data migration class list calling list excel spreadsheet run code');
 findables.find(a=>a[0]==='achievements').push('Cyber TriHack Challenge CTF flags OSINT digital forensics cybersecurity 2026 Zero to Cyber Hero 2025 Sime Darby Property hackathon certifications competitions certificate badge workshop participation');
-findables.find(a=>a[0]==='volunteer').push('CLCS CBC Community Baptist Church Chinese Language Culture Society circus shirt impact Noah’s Ark ProPresenter live slides');
+findables.find(a=>a[0]==='volunteer').push('CLCS CBC Community Baptist Church Chinese Language Culture Society circus-themed escape room circus escape room shirt impact Noah’s Ark ProPresenter live slides');
 findables.find(a=>a[0]==='bookxcess').push('Figma UI/UX book store shopping survey search filters online bookstore e-commerce');
 function results(){
  const q=$('#query').value.toLowerCase().trim();
