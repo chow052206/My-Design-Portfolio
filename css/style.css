@@ -1,7 +1,7 @@
-@font-face{font-family:DM;src:url(assets/DMSans_400Regular.woff) format("woff");font-display:swap}
-@font-face{font-family:DM;src:url(assets/DMSans_700Bold.woff) format("woff");font-weight:700;font-display:swap}
-@font-face{font-family:Note;src:url(assets/Caveat_700Bold.woff) format("woff");font-weight:700;font-display:swap}
-@font-face{font-family:Mono;src:url(assets/DMMono_400Regular.woff) format("woff");font-display:swap}
+@font-face{font-family:DM;src:url(../assets/fonts/DMSans_400Regular.woff) format("woff");font-display:swap}
+@font-face{font-family:DM;src:url(../assets/fonts/DMSans_700Bold.woff) format("woff");font-weight:700;font-display:swap}
+@font-face{font-family:Note;src:url(../assets/fonts/Caveat_700Bold.woff) format("woff");font-weight:700;font-display:swap}
+@font-face{font-family:Mono;src:url(../assets/fonts/DMMono_400Regular.woff) format("woff");font-display:swap}
 :root{--ink:#16162c;--paper:#fffef6;--blue:#3359eb;--navy:#1d3894;--line:#ccd4ea;--grey:#505571;--mono:Mono,"Courier New",monospace;--bar:3.25rem;--edge:2.5px solid var(--ink);--shadow:4px 5px 0 var(--ink);--win: min(64vw,56rem,112dvh);--hgap:clamp(14px,3.8vh,41px)}
 *{box-sizing:border-box}
 body{font:1rem/1.55 DM,Arial,sans-serif;color:var(--ink);margin:0;height:100dvh;overflow:hidden;background:#6bbafe}

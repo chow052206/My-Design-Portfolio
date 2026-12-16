@@ -17,7 +17,7 @@ const apps={
   help:['Help.txt','monitor','Help']
 };
 const keys=Object.keys(work);
-const px=n=>'<svg aria-hidden="true" class="px '+n+'"><use href="assets/icons.svg#'+n+'"/></svg>';
+const px=n=>'<svg aria-hidden="true" class="px '+n+'"><use href="assets/ui/icons.svg#'+n+'"/></svg>';
 let front=null,z=5,alertTimer;
 function notify(t){
   $('#notice').textContent=t;

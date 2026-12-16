@@ -101,27 +101,27 @@ function initTransfer(panel) {
 
 const exhibits = {
   cbc:[
-    ['cbc-sketch.webp','First draft','Annotated lavender I.M.P.A.C.T. shirt concepts with logo and sleeve placement notes.',822,619,1198,17],
-    ['cbc-design.webp','Final design','Front and back drawings of the magenta shirt with English and Chinese lettering.',538,619,1198,151],
-    ['cbc-shirts.webp','Shirt mockup','The front and back of the finished I.M.P.A.C.T. shirt design on a fabric mockup.',850,544,1195,0],
-    ['cbc-ark.webp','Noah’s Ark','Printed Noah’s Ark artwork with a rainbow and animals for Community Baptist Church.',1536,2048],
-    ['cbc-propresenter.webp','Live slides · ProPresenter','Two monitors at CBC show bilingual Chinese and English worship lyrics on the left and the ProPresenter slide controls on the right.',1152,1536]
+    ['volunteer/cbc/sketch.webp','First draft','Annotated lavender I.M.P.A.C.T. shirt concepts with logo and sleeve placement notes.',822,619,1198,17],
+    ['volunteer/cbc/design.webp','Final design','Front and back drawings of the magenta shirt with English and Chinese lettering.',538,619,1198,151],
+    ['volunteer/cbc/shirts.webp','Shirt mockup','The front and back of the finished I.M.P.A.C.T. shirt design on a fabric mockup.',850,544,1195,0],
+    ['volunteer/cbc/ark.webp','Noah’s Ark','Printed Noah’s Ark artwork with a rainbow and animals for Community Baptist Church.',1536,2048],
+    ['volunteer/cbc/propresenter.webp','Live slides · ProPresenter','Two monitors at CBC show bilingual Chinese and English worship lyrics on the left and the ProPresenter slide controls on the right.',1152,1536]
   ],
   clcs:[
-    ['clcs-circus.webp','Photo backdrop','Hand-painted clown, stars and a girl on a paper backdrop with balloons in front.',600,800],
-    ['clcs-hall.webp','Entrance mural','A painted Welcome to Circus banner along the event hallway.',449,800]
+    ['volunteer/clcs/circus.webp','Photo backdrop','Hand-painted clown, stars and a girl on a paper backdrop with balloons in front.',600,800],
+    ['volunteer/clcs/hall.webp','Entrance mural','A painted Welcome to Circus banner along the event hallway.',449,800]
   ],
   credentials:[
-    ['cyber-hero.webp','Workshop badge','APU Zero to Cyber Hero 2025 hands-on hacking workshop badge.',800,800],
-    ['trihack.webp','Certificate of participation','Chow Hui Wen’s certificate for the APU × ENSIIE × IQRA Cyber TriHack Challenge CTF, 25–26 July 2026.',1280,904]
+    ['achievements/cyber-hero.webp','Workshop badge','APU Zero to Cyber Hero 2025 hands-on hacking workshop badge.',800,800],
+    ['achievements/trihack.webp','Certificate of participation','Chow Hui Wen’s certificate for the APU × ENSIIE × IQRA Cyber TriHack Challenge CTF, 25–26 July 2026.',1280,904]
   ],
   bookstore:[
-    ['bookxcess-home.jpg','Homepage · Before','Original BookXcess homepage with banner ads and a dense row of new arrivals.',1080,771],
-    ['bookxcess-home.png','Homepage · After','Redesigned homepage with a top search bar, category shortcuts and a featured book.',1152,820],
-    ['bookxcess-results.jpg','Search results · Before','Original results for Atom showing a wide row of book covers.',1080,772],
-    ['bookxcess-results.png','Search results · After','Redesigned results with a filter panel for genre, language and price.',864,813],
-    ['bookxcess-detail.jpg','Book details · Before','Original Once Upon an Atom page with the description below the purchase options.',1080,771],
-    ['bookxcess-detail.png','Book details · After','Redesigned book page with a large cover, price, description and Add to Cart button.',1152,820]
+    ['projects/bookxcess/home-before.jpg','Homepage · Before','Original BookXcess homepage with banner ads and a dense row of new arrivals.',1080,771],
+    ['projects/bookxcess/home-after.png','Homepage · After','Redesigned homepage with a top search bar, category shortcuts and a featured book.',1152,820],
+    ['projects/bookxcess/results-before.jpg','Search results · Before','Original results for Atom showing a wide row of book covers.',1080,772],
+    ['projects/bookxcess/results-after.png','Search results · After','Redesigned results with a filter panel for genre, language and price.',864,813],
+    ['projects/bookxcess/detail-before.jpg','Book details · Before','Original Once Upon an Atom page with the description below the purchase options.',1080,771],
+    ['projects/bookxcess/detail-after.png','Book details · After','Redesigned book page with a large cover, price, description and Add to Cart button.',1152,820]
   ]
 };
 const groupNames={cbc:'CBC',clcs:'CLCS',credentials:['Zero to Cyber Hero','Cyber TriHack'],bookstore:'BookXcess'};
@@ -148,7 +148,7 @@ for(const group of ['cbc','clcs']){
   rolesTemplate.querySelector('[data-gallery="'+group+'"]').innerHTML=exhibits[group].map((_,i)=>thumb(group,i)).join('');
 }
 const proofTemplate=document.getElementById('achievements-content').content;
-for(const [gallery,file] of Object.entries({workshop:'cyber-hero.webp',ctf:'trihack.webp'})){
+for(const [gallery,file] of Object.entries({workshop:'achievements/cyber-hero.webp',ctf:'achievements/trihack.webp'})){
   const index=exhibits.credentials.findIndex(([src])=>src===file);
   proofTemplate.querySelector('[data-gallery="'+gallery+'"]').innerHTML=thumb('credentials',index);
 }

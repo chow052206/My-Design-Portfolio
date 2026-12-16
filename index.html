@@ -6,18 +6,18 @@
 <meta name="theme-color" content="#fffcf4">
 <title>Chow Hui Wen | Portfolio</title>
 <meta name="description" content="Explore Chow Hui Wen’s UI/UX work, frontend projects, experience and volunteering in Kuala Lumpur.">
-<link rel="icon" href="icon.svg">
-<link rel="preload" href="assets/dossier.webp" as="image">
-<link rel="stylesheet" href="cases.css">
-<link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="archive.css">
-<link rel="stylesheet" href="exhibits.css">
-<link rel="preload" href="assets/BodoniModa_400Regular.woff" as="font" type="font/woff" crossorigin>
-<script defer src="exhibits.js"></script>
-<link rel="stylesheet" href="grades.css">
-<script defer src="grades.js"></script>
-<script defer src="cases.js"></script>
-<script defer src="portfolio.js"></script>
+<link rel="icon" href="assets/ui/icon.svg">
+<link rel="preload" href="assets/ui/dossier.webp" as="image">
+<link rel="stylesheet" href="css/cases.css">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/archive.css">
+<link rel="stylesheet" href="css/exhibits.css">
+<link rel="preload" href="assets/fonts/BodoniModa_400Regular.woff" as="font" type="font/woff" crossorigin>
+<script defer src="js/exhibits.js"></script>
+<link rel="stylesheet" href="css/grades.css">
+<script defer src="js/grades.js"></script>
+<script defer src="js/cases.js"></script>
+<script defer src="js/portfolio.js"></script>
 </head>
 <body class="archive">
 <svg width="0" height="0" style="position:fixed" aria-hidden="true"><symbol id="grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></symbol>
@@ -52,7 +52,7 @@
    <path d="M76 98C54 91 -5 48 9 31S48 41 56 55C52 24 80 -2 94 8C119 27 82 77 66 101"/>
   </svg>
   <button class="filecover" data-open="projects" aria-label="Open projects">
-    <img src="assets/dossier.webp" fetchpriority="high" width="1586" height="992" alt="">
+    <img src="assets/ui/dossier.webp" fetchpriority="high" width="1586" height="992" alt="">
     <span class="year-tab">2026</span>
     <span class="covertext">
       <span class="hand">Hi, I’m
@@ -73,15 +73,15 @@
  </div>
 </div>
 <button class="stationery availability" data-open="contact"><b></b>Open for internships<span>Mar – Jun 2027</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></button>
-<nav class="left files" aria-label="Portfolio files"><button class="shortcut" data-open="about"><span class="stationery object obj-about" aria-hidden="true"><span class="id-print"><b>ID CARD</b><picture class="personal"><img src="assets/huiwen-portrait.webp" width="1152" height="1536" alt=""></picture><span>Hui Wen</span><i></i></span></span><svg aria-hidden="true" class="px about"><use href="assets/icons.svg#about"/></svg><span>About me</span></button><button class="shortcut" data-open="experience"><span class="stationery object obj-experience" aria-hidden="true"></span><svg aria-hidden="true" class="px job"><use href="assets/icons.svg#job"/></svg><span>Experience</span></button><button class="shortcut" data-open="volunteer"><span class="stationery object obj-volunteer" aria-hidden="true"></span><svg aria-hidden="true" class="px vol"><use href="assets/icons.svg#vol"/></svg><span>Volunteer</span></button></nav>
+<nav class="left files" aria-label="Portfolio files"><button class="shortcut" data-open="about"><span class="stationery object obj-about" aria-hidden="true"><span class="id-print"><b>ID CARD</b><picture class="personal"><img src="assets/profile/huiwen-portrait.webp" width="1152" height="1536" alt=""></picture><span>Hui Wen</span><i></i></span></span><svg aria-hidden="true" class="px about"><use href="assets/ui/icons.svg#about"/></svg><span>About me</span></button><button class="shortcut" data-open="experience"><span class="stationery object obj-experience" aria-hidden="true"></span><svg aria-hidden="true" class="px job"><use href="assets/ui/icons.svg#job"/></svg><span>Experience</span></button><button class="shortcut" data-open="volunteer"><span class="stationery object obj-volunteer" aria-hidden="true"></span><svg aria-hidden="true" class="px vol"><use href="assets/ui/icons.svg#vol"/></svg><span>Volunteer</span></button></nav>
 <nav class="right files" aria-label="More portfolio files">
-<button class="shortcut" data-open="resume"><span class="stationery object obj-resume" aria-hidden="true"></span><svg aria-hidden="true" class="px pdf"><use href="assets/icons.svg#pdf"/></svg><span>Résumé.pdf</span></button><button class="shortcut" data-open="achievements"><span class="stationery object obj-achievements" aria-hidden="true"></span><svg aria-hidden="true" class="px award"><use href="assets/icons.svg#award"/></svg><span>Achievements</span></button>
-<button class="shortcut" data-open="contact"><span class="stationery object obj-contact" aria-hidden="true"></span><svg aria-hidden="true" class="px mail"><use href="assets/icons.svg#mail"/></svg><span>Contact</span></button></nav>
+<button class="shortcut" data-open="resume"><span class="stationery object obj-resume" aria-hidden="true"></span><svg aria-hidden="true" class="px pdf"><use href="assets/ui/icons.svg#pdf"/></svg><span>Résumé.pdf</span></button><button class="shortcut" data-open="achievements"><span class="stationery object obj-achievements" aria-hidden="true"></span><svg aria-hidden="true" class="px award"><use href="assets/ui/icons.svg#award"/></svg><span>Achievements</span></button>
+<button class="shortcut" data-open="contact"><span class="stationery object obj-contact" aria-hidden="true"></span><svg aria-hidden="true" class="px mail"><use href="assets/ui/icons.svg#mail"/></svg><span>Contact</span></button></nav>
 <div id="layer"></div>
 <div id="minimized" aria-label="Minimized windows"></div>
 </main>
 <div id="notice" role="status"></div>
-<template id="projects-content"><div class="tools"><span><svg aria-hidden="true" class="px folder"><use href="assets/icons.svg#folder"/></svg> <b>Desktop / Projects</b></span><div class="views"><button title="Grid view" aria-label="Grid view" data-layout="grid" aria-pressed="true"><svg class="i"><use href="#grid"/></svg></button><button title="List view" aria-label="List view" data-layout="list" aria-pressed="false"><svg class="i"><use href="#list"/></svg></button></div></div>
+<template id="projects-content"><div class="tools"><span><svg aria-hidden="true" class="px folder"><use href="assets/ui/icons.svg#folder"/></svg> <b>Desktop / Projects</b></span><div class="views"><button title="Grid view" aria-label="Grid view" data-layout="grid" aria-pressed="true"><svg class="i"><use href="#grid"/></svg></button><button title="List view" aria-label="List view" data-layout="list" aria-pressed="false"><svg class="i"><use href="#list"/></svg></button></div></div>
 <div class="stationery folder-tabs" aria-label="Filter projects">
 <button data-filter="all" aria-pressed="true">All</button>
 <button data-filter="ui" aria-pressed="false">UI/UX</button>
@@ -91,16 +91,16 @@
 </div>
 <div class="projects" id="projects">
 <article data-kind="ui"><button class="project" data-open="enclave" >
-<span class="cover enclave" aria-hidden="true"><span class="phones"><span class="device one"><img width="488" height="1055" src="assets/E14.png" alt=""></span><span class="device two"><img width="488" height="1268" src="assets/E28.png" alt=""></span></span></span>
+<span class="cover enclave" aria-hidden="true"><span class="phones"><span class="device one"><img width="488" height="1055" src="assets/projects/enclave/welcome.png" alt=""></span><span class="device two"><img width="488" height="1268" src="assets/projects/enclave/dashboard.png" alt=""></span></span></span>
 <span class="caption"><span><strong>Enclave</strong><small>Mobile UI/UX · React Native · Expo</small></span></span></button></article>
 <article data-kind="ui web"><button class="project" data-open="bookxcess">
-<span class="cover bookxcess" aria-hidden="true"><span class="browser"><i></i><img width="1152" height="820" src="assets/bookxcess-home.png" alt=""></span></span>
+<span class="cover bookxcess" aria-hidden="true"><span class="browser"><i></i><img width="1152" height="820" src="assets/projects/bookxcess/home-after.png" alt=""></span></span>
 <span class="caption"><span><strong>BookXcess</strong><small>Online bookstore redesign · Figma</small></span></span></button></article>
 <article data-kind="ui web"><button class="project" data-open="apcycle" >
-<span class="cover apcycle" aria-hidden="true"><span class="apart"><span class="aptype">APCycle<small>Campus e-waste collection</small></span><img width="1254" height="1254" src="assets/login-retro.webp" alt=""></span></span>
+<span class="cover apcycle" aria-hidden="true"><span class="apart"><span class="aptype">APCycle<small>Campus e-waste collection</small></span><img width="1254" height="1254" src="assets/projects/apcycle/login-retro.webp" alt=""></span></span>
 <span class="caption"><span><strong>APCycle</strong><small>Product design · React · TypeScript</small></span></span></button></article>
 <article data-kind="ui web"><button class="project" data-open="ride" >
-<span class="cover ride" aria-hidden="true"><span class="browser"><i></i><img width="1252" height="537" src="assets/A363.jpeg" loading="lazy" alt=""></span></span>
+<span class="cover ride" aria-hidden="true"><span class="browser"><i></i><img width="1252" height="537" src="assets/projects/apu-goride/ride-search.jpeg" loading="lazy" alt=""></span></span>
 <span class="caption"><span><strong>APU GoRide</strong><small>Responsive web · JavaScript · PHP · MySQL</small></span></span></button></article>
 <article data-kind="automation"><button class="project" data-open="sheets" >
 <span class="cover sheets" aria-hidden="true"><span class="sheetart"><span class="paper"><span class="paperhead"><svg viewBox="0 0 32 40"><path d="M2 0h18l10 10v30H2Z" fill="#159861"/><path d="M20 0v11h10" fill="#96dab9"/><path d="M8 17h16v14H8Zm6 0v13M8 22h16M8 26h16" fill="none" stroke="white" stroke-width="1.7"/></svg>Class lists</span><span class="table"><b>Student</b><b>Old class</b><b>New class</b><span>Mei Tan</span><span>Monday</span><em>Wednesday</em><span>S. Lim</span><span>Friday</span><em>Friday</em><span>J. Lee</span><span>Tuesday</span><em>Thursday</em></span></span><span class="code">&lt;/&gt;</span></span></span>
@@ -118,7 +118,7 @@
 <div class="id-area">
   <button type="button" class="flip" data-command="flip" aria-pressed="false" aria-label="Flip ID card">
   <span class="id-physical">
-   <span class="object obj-about front-id" aria-hidden="true"><span class="id-print"><b>ID CARD</b><picture class="personal"><img src="assets/huiwen-portrait.webp" width="1152" height="1536" alt=""></picture><span>Hui Wen</span><i></i></span></span>
+   <span class="object obj-about front-id" aria-hidden="true"><span class="id-print"><b>ID CARD</b><picture class="personal"><img src="assets/profile/huiwen-portrait.webp" width="1152" height="1536" alt=""></picture><span>Hui Wen</span><i></i></span></span>
    <span class="object obj-about reverse-id" aria-hidden="true"><span class="id-print"><b>ID CARD</b><strong>Penang<br>↓<br>Kuala Lumpur</strong><em>APU<br>Diploma in ICT<br>Software<br>Engineering</em><i></i></span></span>
   </span>
   <span class="flip-label"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8q7-9 16 0l1 2m0-6v6h-6M20 16Q13 25 4 16l-1-2m0 6v-6h6"/></svg>Flip ID</span></button>
@@ -142,7 +142,7 @@
 <dt>Testing</dt><dd>Test cases, edge cases, data validation</dd>
 <dt>Languages</dt><dd>Mandarin, English, Malay, Hokkien</dd>
 </dl>
-<button class="action" data-open="experience"><svg aria-hidden="true" class="px job"><use href="assets/icons.svg#job"/></svg>My experience</button>
+<button class="action" data-open="experience"><svg aria-hidden="true" class="px job"><use href="assets/ui/icons.svg#job"/></svg>My experience</button>
 </div></template>
 <template id="experience-content"><div class="page history"><h2>Work experience</h2><div class="jobs">
 <details open><summary><time>Feb – Nov 2026</time><span>IT &amp; Operations Administrator<small>Top Scholar Education</small></span><svg class="i"><use href="#plus"/></svg></summary><p>I built a Google Sheets workflow for managing student records and generating calling lists. I also investigated data mismatches, wrote operating instructions and worked with the IT team on fixes.</p></details>
@@ -150,10 +150,10 @@
 <details><summary><time>Apr – Oct 2024</time><span>Office Assistant<small>Archivengers Design (KYSA)</small></span><svg class="i"><use href="#plus"/></svg></summary><p>I revised architectural drawings in AutoCAD and helped with project documentation and site checks, including work related to the Penang LRT.</p></details>
 </div>
 <section id="volunteering"><h2>Volunteer experience</h2>
-<article class="role"><svg aria-hidden="true" class="px monitor"><use href="assets/icons.svg#monitor"/></svg><div><time>Jun 2025 – Present</time><h3>Community Baptist Church (CBC)</h3><strong>Presentation Slides Operator &amp; Creative Design Volunteer</strong>
+<article class="role"><svg aria-hidden="true" class="px monitor"><use href="assets/ui/icons.svg#monitor"/></svg><div><time>Jun 2025 – Present</time><h3>Community Baptist Church (CBC)</h3><strong>Presentation Slides Operator &amp; Creative Design Volunteer</strong>
 <p>I prepare slides in ProPresenter and run them live during services. I also help design T-shirts, create visuals for events and decorate the space for celebrations.</p></div>
 <div class="prints" data-gallery="cbc"></div></article>
-<article class="role"><svg aria-hidden="true" class="px vol"><use href="assets/icons.svg#vol"/></svg><div><time>Aug – Nov 2025</time><h3>APU Chinese Language &amp; Culture Society (CLCS)</h3><strong>Decoration Committee Member</strong>
+<article class="role"><svg aria-hidden="true" class="px vol"><use href="assets/ui/icons.svg#vol"/></svg><div><time>Aug – Nov 2025</time><h3>APU Chinese Language &amp; Culture Society (CLCS)</h3><strong>Decoration Committee Member</strong>
 <p>I helped plan the theme and decorate the venue. For our circus event, we lined the hallway with hand-painted murals and set up a photo backdrop with balloons.</p></div>
 <div class="prints" data-gallery="clcs"></div></article>
 <a class="textlink" href="https://www.linkedin.com/in/chow-hui-wen-086197269/" target="_blank" rel="noopener">View my LinkedIn profile</a>
@@ -179,15 +179,15 @@
   </article>
  </div>
 </template>
-<template id="contact-content"><div class="page contact"><span class="stationery object obj-contact" aria-hidden="true"></span><svg aria-hidden="true" class="px mail"><use href="assets/icons.svg#mail"/></svg><h2>Let’s talk!</h2>
+<template id="contact-content"><div class="page contact"><span class="stationery object obj-contact" aria-hidden="true"></span><svg aria-hidden="true" class="px mail"><use href="assets/ui/icons.svg#mail"/></svg><h2>Let’s talk!</h2>
 <p>I’m looking for an internship from <strong>15 March to 4 June 2027</strong>. I’m especially interested in UI/UX, frontend development and software testing.</p>
 <div class="address"><a href="mailto:chow052206@gmail.com">chow052206@gmail.com</a><button title="Copy email address" aria-label="Copy email address" data-command="copy"><svg class="i"><use href="#copy"/></svg></button></div>
 <div class="social"><a href="https://www.linkedin.com/in/chow-hui-wen-086197269/" rel="noopener" target="_blank">LinkedIn</a><a href="https://github.com/chow052206" rel="noopener" target="_blank">GitHub</a><button data-open="resume">Résumé</button></div></div></template>
 <template id="resume-content">
 <div class="tools cvtools"><a href="CV_ChowHuiWen.pdf" target="_blank" rel="noopener">Open PDF</a><a href="CV_ChowHuiWen.pdf" download><svg class="i"><use href="#download"/></svg>Download</a></div>
-<div class="pages"><img src="assets/cv-page1.png" width="1224" height="1584" alt="Page 1 of Chow Hui Wen’s original CV. Download the PDF for selectable text."><img src="assets/cv-page2.png" alt="Page 2 of Chow Hui Wen’s original CV." width="1224" height="1584"></div>
+<div class="pages"><img src="assets/profile/cv-page1.png" width="1224" height="1584" alt="Page 1 of Chow Hui Wen’s original CV. Download the PDF for selectable text."><img src="assets/profile/cv-page2.png" alt="Page 2 of Chow Hui Wen’s original CV." width="1224" height="1584"></div>
 </template>
-<template id="help-content"><div class="page help"><h2>Exploring my portfolio</h2><p>Open a file with one click or tap. Use the File menu to find everything, including my original CV.</p><p>On a computer, drag any title bar to move a window, or double-click the bar to maximise it. Minimized windows appear at the bottom of the desktop.</p><dl><dt>Ctrl / ⌘ K</dt><dd>Find a file</dd><dt>Esc</dt><dd>Close the active window or menu</dd><dt>View</dt><dd>Show the desktop, restore all windows or arrange them.</dd></dl><button class="action" data-open="welcome"><svg aria-hidden="true" class="px monitor"><use href="assets/icons.svg#monitor"/></svg>Back to desktop</button></div></template>
+<template id="help-content"><div class="page help"><h2>Exploring my portfolio</h2><p>Open a file with one click or tap. Use the File menu to find everything, including my original CV.</p><p>On a computer, drag any title bar to move a window, or double-click the bar to maximise it. Minimized windows appear at the bottom of the desktop.</p><dl><dt>Ctrl / ⌘ K</dt><dd>Find a file</dd><dt>Esc</dt><dd>Close the active window or menu</dd><dt>View</dt><dd>Show the desktop, restore all windows or arrange them.</dd></dl><button class="action" data-open="welcome"><svg aria-hidden="true" class="px monitor"><use href="assets/ui/icons.svg#monitor"/></svg>Back to desktop</button></div></template>
 <template id="search-content"><div class="find"><label for="query">Search Hui Wen’s files</label><input id="query" type="search" placeholder="Try Enclave or volunteering…" autocomplete="off"><div id="results"></div></div></template>
 <dialog id="viewer" aria-labelledby="photo-label">
   <div class="photo-toolbar">
