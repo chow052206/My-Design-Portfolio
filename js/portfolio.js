@@ -6,7 +6,7 @@ const mobile=matchMedia('(max-width:760px),(max-height:520px)');
 const winMap=new Map(),lastFocus=new Map();
 const apps={
   welcome:['Home','monitor','Home'],
-  projects:['Projects','folder','Projects'],
+  projects:['Selected Projects','folder','Selected Projects'],
   about:['About_me.txt','about','About me'],
   experience:['Experience.log','job','Experience'],
   volunteer:['Volunteer experience','vol','Volunteering'],
@@ -127,7 +127,7 @@ function discard(w,mini=false){
   if(!mini)lastFocus.delete(id);
 }
 function makeWindow(id){
- const [title,icon]=apps[id]||['Project','folder'];
+ const [title,icon]=apps[id]||['Selected Project','folder'];
  const w=document.createElement('section');w.className='window';w.dataset.id=id;w.dataset.icon=icon;
  w.setAttribute('aria-label',title);
  w.innerHTML='<div class="title">'+px(icon)+'<strong>'+title+'</strong><div class="controls"><button data-w="min" aria-label="Minimize" title="Minimize"></button><button data-w="max" aria-label="Maximize" title="Maximize"></button><button data-w="close" aria-label="Close" title="Close"></button></div></div><div class="window-body" tabindex="-1"></div>';
@@ -152,8 +152,8 @@ function makeWindow(id){
 function detail(w,id){
   const item=work[id],next=keys[(keys.indexOf(id)+1)%keys.length],body=$('.window-body',w);
   w.dataset.project=id;w.setAttribute('aria-label',item.name);
-  $('.title strong',w).textContent=item.name+' — Project';
-  body.innerHTML='<div class="tools"><button data-open="projects">'+px('folder')+'Projects</button><span>Case study</span></div><div id="details" class="page"><h2>'+item.name+'</h2><p class="meta">'+item.meta+'</p>'+item.body+'<div style="margin-top:2rem"><button class="action" data-open="'+next+'">Next project · '+work[next].name+'</button></div></div>';
+  $('.title strong',w).textContent=item.name;
+  body.innerHTML='<div class="tools"><button data-open="projects">'+px('folder')+'Selected Projects</button><span>Case study</span></div><div id="details" class="page"><h2>'+item.name+'</h2><p class="meta">'+item.meta+'</p>'+item.body+'<div style="margin-top:2rem"><button class="action" data-open="'+next+'">Next project · '+work[next].name+'</button></div></div>';
   if(id==='grades')initGrades($('.exam',body));
   if(id==='sheets')initTransfer($('.transfer',body));
   body.scrollTop=0;

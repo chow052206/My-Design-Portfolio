@@ -249,3 +249,9 @@ body.archive{
 
 .code-id:before,.id-print i{background:url("../assets/ui/bars.svg") 0 0 / 100% 100% no-repeat}
 @media(max-width:335px){.availability{gap:.54em}.availability span{padding-left:.54em}.archive .shortcut[data-open=achievements]>span:last-child{font-size:.735rem}}
+@media (min-width:761px) {
+ .archive .window[data-id=case] .title strong::after{content:" — Selected Project"}
+}
+@media (max-width:460px) {
+ .archive .desktop-path{display:none}
+}
