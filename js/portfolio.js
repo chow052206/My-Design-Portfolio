@@ -190,6 +190,8 @@ findables.find(a=>a[0]==='sheets').push('Student list automation workflow automa
 findables.find(a=>a[0]==='achievements').push('Cyber TriHack Challenge CTF flags OSINT digital forensics cybersecurity 2026 Zero to Cyber Hero 2025 Sime Darby Property hackathon certifications competitions certificate badge workshop participation');
 findables.find(a=>a[0]==='volunteer').push('CLCS CBC Community Baptist Church Chinese Language Culture Society circus-themed escape room circus escape room shirt impact Noah’s Ark ProPresenter live slides');
 findables.find(a=>a[0]==='bookxcess').push('Figma UI/UX book store shopping survey search filters online bookstore e-commerce');
+findables.find(a=>a[0]==='ride').push('case study passenger research wireframes PHP JavaScript MySQL');
+findables.find(a=>a[0]==='bookxcess').push('case study research wireframe');
 function results(){
  const q=$('#query').value.toLowerCase().trim();
  const simplify=value=>value.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
@@ -294,7 +296,7 @@ window.addEventListener('resize',()=>{
 // Link directly to individual pieces while keeping the ordinary desktop as the homepage.
 function openLinkedFile(){
   const routes = new Map([
-    ['#exam-grade-calculator','grades'], ['#student-record-transfer','sheets'], ['#bookxcess','bookxcess'],
+    ['#exam-grade-calculator','grades'], ['#student-record-transfer','sheets'], ['#bookxcess','bookxcess'], ['#apu-goride','ride'],
     ['#volunteer','volunteer'], ['#achievements','achievements'], ['#tools','about']
   ]);
   const id=routes.get(location.hash);

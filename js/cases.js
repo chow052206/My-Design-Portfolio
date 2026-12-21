@@ -10,18 +10,31 @@ const work = {
     <figure><div><img width="488" height="1055" src="assets/projects/enclave/welcome.png" alt="Enclave welcome screen"><img class="quick-access" width="488" height="1014" src="assets/projects/enclave/dashboard.png" alt="Quick actions and recent updates on the resident dashboard"><img width="488" height="1055" src="assets/projects/enclave/navigation.png" alt="Turn guidance with an estimated arrival time"></div><figcaption>Welcome, resident dashboard and in-trip navigation. The team used Figma, Expo and TypeScript.</figcaption></figure>`
   },
   bookxcess:{
-    name:'BookXcess',meta:'E-commerce redesign · APU team project · Figma',
-    body:`<p>On the original BookXcess homepage, a row of promotions competed with the books for attention. I worked with three classmates on a redesign informed by <strong>30 survey responses</strong>. We wanted readers to find a book, check the price and feel confident adding it to their cart.</p>
-    <h3>Browsing the homepage</h3>
-    <p>We gave search a prominent spot at the top and replaced the crowded opening with a row of categories and one featured book.</p>
+    name:'BookXcess',meta:'UI/UX case study · APU team of four · Figma',
+    body:`<section class="study book-study">
+    <p class="lead">How would you find a book under RM30 and add one copy to your cart?</p>
+    <p>My brief covered the survey, competitor research and wireframes. Our team redesigned the journey from the homepage to the cart.</p>
+    <h3><span>01 / Problem</span>Too many places to start</h3>
+    <p>Promotions competed with titles on the original homepage. A reader looking for a particular book needed a clear starting point, while someone browsing still needed a way to explore.</p>
+    <h3><span>02 / Research</span>What 30 respondents told us</h3>
+    <p>We asked about search, price and trust. These counts show how many people selected 4 or 5 on a five-point agreement scale.</p>
+    <ul class="findings">${[[23,'Found search easier than browsing categories'],[24,'Expected to filter results by price'],[27,'Trusted a clean layout more than a cluttered one']].map(([n,s])=>`<li><strong>${n} / 30</strong><span>${s}</span><i aria-hidden="true" style="--score:${n/30*100}%"></i></li>`).join('')}</ul>
+    <h3><span>03 / Wireframe</span>Where should filters go?</h3>
+    <figure class="scheme"><div class="layout-map" role="img" aria-label="Search across the top, filters on the left and two books with prices on the right">
+      <b>Search for a book</b><span>Genre<br>Language<br>Price range</span><span><i></i>Title<br>RM 00.00</span><span><i></i>Title<br>RM 00.00</span>
+    </div><figcaption>Search results wireframe reconstructed from our final Figma screen.</figcaption></figure>
+    <p>Keeping filters visible costs space for book covers. We chose that trade-off so readers could adjust their budget while comparing results.</p>
+    <h3><span>04 / Design decisions</span>Give search priority</h3>
+    <p>We kept search at the top, reduced the competing promotions and kept categories for readers without a particular title in mind.</p>
     ${bookPair('home')}
-    <h3>Narrowing the results</h3>
-    <p>Readers can filter by genre, language and price. Each cover sits next to its title and price so it’s clear which details belong together.</p>
+    <p><strong>Show prices alongside covers.</strong> The filter panel groups genre, language and price. Each result keeps its title and price directly below the cover.</p>
     ${bookPair('results')}
-    <h3>Choosing a book</h3>
-    <p>We brought the price, description and purchase controls together beside a larger book cover. The quantity selector now sits next to “Add to Cart”.</p>
+    <p><strong>Make the last decision easier.</strong> Readers can check the price and quantity beside “Add to Cart” without scrolling past the description.</p>
     ${bookPair('detail')}
-    <p><a href="https://drive.google.com/file/d/1jnN6EKyhIhXwj-CUdD3QJUMf5whX6wG1/view?usp=drive_link" target="_blank" rel="noopener noreferrer">View the group presentation on Google Drive ↗</a></p>`
+    <h3><span>05 / Outcome</span>A Figma redesign ready to test</h3>
+    <p>Our team produced a set of redesigned screens covering search, filtering and purchase. To evaluate the redesign, I’d give readers the same RM30 task on both versions and compare completion, wrong turns and time taken.</p>
+    <p><a href="https://drive.google.com/file/d/1jnN6EKyhIhXwj-CUdD3QJUMf5whX6wG1/view?usp=drive_link" target="_blank" rel="noopener noreferrer">View the group presentation</a></p>
+    </section>`
   },
   apcycle:{
     name:'APCycle',meta:'APU capstone · UI/UX & frontend · React and TypeScript',
@@ -33,14 +46,32 @@ const work = {
     <p>Collectors record items, technicians assess them, and students can check their item history and rewards. The prototype uses sample data so the team can walk through each role before connecting a backend.</p>`
   },
   ride:{
-    name:'APU GoRide',meta:'APU team project · Passenger module · PHP, MySQL & JavaScript',
-    body:`<p>Students travelling to campus need to know whether a ride fits their route, schedule and budget. I designed and built the passenger side of our carpooling website, from the initial wireframes to the database integration.</p>
-    <figure><img width="1252" height="537" src="assets/projects/apu-goride/ride-search.jpeg" alt="GoRide's search page showing the trip form beside a map of Kuala Lumpur"><figcaption>The search form and route preview share a screen.</figcaption></figure>
-    <h3>Making a regular trip easier</h3>
-    <p>Commuters can use a saved address for either end of the trip. For a one-off pickup, they can enter a new location without changing their usual stops.</p>
-    <figure><img width="827" height="689" src="assets/projects/apu-goride/search-wireframe.jpeg" alt="Desktop ride search wireframe" style="max-width:min(100%,28rem)"><figcaption>Early wireframe for the passenger search.</figcaption></figure>
-    <h3>Before requesting a seat</h3>
-    <p>The passenger can check the route and estimated fare, request a seat and revisit the trip pass to see whether the driver has accepted.</p>`
+    name:'APU GoRide',meta:'Passenger module · UI/UX & frontend · APU team project',
+    body:`<section class="study ride-study">
+    <p class="lead">A ride goes to campus at the right time. Does it pick me up nearby, and do I actually have a seat?</p>
+    <p>I designed and built the passenger side of our carpooling website. I used HTML, CSS and JavaScript for the responsive interface and PHP to connect it to MySQL.</p>
+    <h3><span>01 / Problem</span>Finding a ride and securing a seat</h3>
+    <p>A passenger needs to check the route and fare before asking for a ride. After sending a request, they still need to know whether the driver has accepted it.</p>
+    <h3><span>02 / Research</span>Two pickup scenarios</h3>
+    <p>I compared two tasks in the project requirements and passenger flow. For a daily commute, typing the same address every morning adds work. For a one-off pickup, changing a saved address creates work for tomorrow.</p>
+    <p>I put <strong>Saved Location</strong> and <strong>Enter Manually</strong> at both ends of the journey. A passenger can change just the pickup and keep their usual destination.</p>
+    <h3><span>03 / Wireframes</span>What belongs on each screen?</h3>
+    <div class="book-pair ride-pair">${thumb('passenger',0)}${thumb('passenger',1)}</div>
+    <p>The search form asks for stops, date and time. The details screen adds the driver, available seats and fare. On mobile, the map and details stack so the form stays readable.</p>
+    <h3><span>04 / Design decisions</span>Turn a map placeholder into a route</h3>
+    <p>A map centred on the city still leaves the passenger guessing. I used JavaScript to send both stops to OSRM, then drew the route in Leaflet and fitted the map to the whole journey.</p>
+    <div class="book-pair live-view">${thumb('passenger',2)}</div>
+    <h3><span>05 / Outcome</span>One ride, independent requests</h3>
+    <p>Our first database design linked a ride to one passenger. We moved requests into their own table. Now each passenger can see a pending request, cancel it or view a trip pass after the driver accepts.</p>
+    <section class="seat-test" aria-label="Ride request demo">
+    <div class="seat-top"><strong>Try the request flow</strong><button type="button" data-reset-ride>Reset</button></div>
+    <p>Sample trip to APU · Two passengers have requested seats. Cancel Mei’s request, then check Adam’s status.</p>
+    <div class="rider"><b>Mei</b><span data-state>Pending</span><button type="button" data-change="Cancelled">Cancel request</button></div>
+    <div class="rider"><b>Adam</b><span data-state>Pending</span><button type="button" data-change="Accepted">Driver accepts</button></div>
+    <p class="demo-note" role="status">Both passengers are waiting for the driver.</p>
+    </section>
+    <p><strong>What I’d test next</strong> · I’d ask a student to request a seat and explain whether they can board yet. If they mistake “Pending” for a booking, I’d try “Waiting for driver approval”.</p>
+    </section>`
   },
   sheets:{
     name:'Student record transfer',meta:'Top Scholar Education · Google Sheets',
@@ -76,3 +107,22 @@ const work = {
     <p><a href="https://github.com/chow052206/Exam-Grade-Calculator/blob/main/exam_average_calculator.py" target="_blank" rel="noopener noreferrer">View my original Python code on GitHub ↗</a></p>`
   }
 };
+
+// An illustrative, in-memory version of two independent passenger requests.
+document.addEventListener('click',event=>{
+  const button=event.target.closest('.seat-test button');
+  if(!button)return;
+  const demo=button.closest('.seat-test');
+  const [mei,adam]=demo.querySelectorAll('[data-state]');
+  if(button.hasAttribute('data-reset-ride')){
+    mei.textContent=adam.textContent='Pending';
+    demo.querySelectorAll('[data-change]').forEach(b=>b.disabled=false);
+  }else{
+    button.closest('.rider').querySelector('[data-state]').textContent=button.dataset.change;
+    button.disabled=true;
+  }
+  const cancelled=mei.textContent==='Cancelled', accepted=adam.textContent==='Accepted';
+  demo.querySelector('[role=status]').textContent=cancelled
+   ? 'Mei cancelled her request. '+(accepted?'Adam’s trip pass is available.':'Adam is still waiting for the driver.')
+   : accepted?'Adam’s trip pass is available. Mei is still waiting for the driver.':'Both passengers are waiting for the driver.';
+});

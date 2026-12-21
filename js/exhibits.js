@@ -115,6 +115,11 @@ const exhibits = {
     ['achievements/cyber-hero.webp','Workshop badge','APU Zero to Cyber Hero 2025 hands-on hacking workshop badge.',800,800],
     ['achievements/trihack.webp','Certificate of participation','Chow Hui Wen’s certificate for the APU × ENSIIE × IQRA Cyber TriHack Challenge CTF, 25–26 July 2026.',1280,904]
   ],
+  passenger:[
+    ['projects/apu-goride/search-wireframe.jpeg','Search ride','Wireframe for choosing stops, date and time beside a map placeholder.',827,689],
+    ['projects/apu-goride/details-wireframe.png','Ride details','Wireframe with a driver, vehicle, fare and Request Ride button.',655,528],
+    ['projects/apu-goride/ride-search.jpeg','Implemented search page','Search fields beside the interactive map before selecting stops.',1252,537]
+  ],
   bookstore:[
     ['projects/bookxcess/home-before.jpg','Homepage · Before','Original BookXcess homepage with banner ads and a dense row of new arrivals.',1080,771],
     ['projects/bookxcess/home-after.png','Homepage · After','Redesigned homepage with a top search bar, category shortcuts and a featured book.',1152,820],
@@ -124,7 +129,7 @@ const exhibits = {
     ['projects/bookxcess/detail-after.png','Book details · After','Redesigned book page with a large cover, price, description and Add to Cart button.',1152,820]
   ]
 };
-const groupNames={cbc:'CBC',clcs:'CLCS',credentials:['Zero to Cyber Hero','Cyber TriHack'],bookstore:'BookXcess'};
+const groupNames={cbc:'CBC',clcs:'CLCS',credentials:['Zero to Cyber Hero','Cyber TriHack'],bookstore:'BookXcess',passenger:'APU GoRide'};
 function imageFrame(item){
   const [file,,alt,w,h,full=w,x=0]=item;
   return `<span class="image-frame" style="aspect-ratio:${w}/${h}"><img width="${full}" height="${h}" style="width:${full/w*100}%;margin-left:-${x/w*100}%" src="assets/${file}" alt="${alt}"></span>`;
