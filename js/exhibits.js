@@ -112,8 +112,9 @@ const exhibits = {
     ['volunteer/clcs/hall.webp','Entrance mural','A painted Welcome to Circus banner along the event hallway.',449,800]
   ],
   credentials:[
-    ['achievements/cyber-hero.webp','Workshop badge','APU Zero to Cyber Hero 2025 hands-on hacking workshop badge.',800,800],
-    ['achievements/trihack.webp','Certificate of participation','Chow Hui Wen’s certificate for the APU × ENSIIE × IQRA Cyber TriHack Challenge CTF, 25–26 July 2026.',1280,904]
+    ['achievements/sime-darby-2026.webp','Certificate of Achievement','Chow Hui Wen’s Certificate of Achievement for participating in the Sime Darby Property University Hackathon 2026.',1132,1600],
+    ['achievements/trihack.webp','Certificate of participation','Chow Hui Wen’s certificate for the APU × ENSIIE × IQRA Cyber TriHack Challenge CTF, 25–26 July 2026.',1280,904],
+    ['achievements/cyber-hero.webp','Workshop badge','APU Zero to Cyber Hero 2025 hands-on hacking workshop badge.',800,800]
   ],
   passenger:[
     ['projects/apu-goride/search-wireframe.jpeg','Search ride','Wireframe for choosing stops, date and time beside a map placeholder.',827,689],
@@ -129,7 +130,7 @@ const exhibits = {
     ['projects/bookxcess/detail-after.png','Book details · After','Redesigned book page with a large cover, price, description and Add to Cart button.',1152,820]
   ]
 };
-const groupNames={cbc:'CBC',clcs:'CLCS',credentials:['Zero to Cyber Hero','Cyber TriHack'],bookstore:'BookXcess',passenger:'APU GoRide'};
+const groupNames={cbc:'CBC',clcs:'CLCS',credentials:['Sime Darby Property','Cyber TriHack','Zero to Cyber Hero'],bookstore:'BookXcess',passenger:'APU GoRide'};
 function imageFrame(item){
   const [file,,alt,w,h,full=w,x=0]=item;
   return `<span class="image-frame" style="aspect-ratio:${w}/${h}"><img width="${full}" height="${h}" style="width:${full/w*100}%;margin-left:-${x/w*100}%" src="assets/${file}" alt="${alt}"></span>`;
@@ -153,7 +154,7 @@ for(const group of ['cbc','clcs']){
   rolesTemplate.querySelector('[data-gallery="'+group+'"]').innerHTML=exhibits[group].map((_,i)=>thumb(group,i)).join('');
 }
 const proofTemplate=document.getElementById('achievements-content').content;
-for(const [gallery,file] of Object.entries({workshop:'achievements/cyber-hero.webp',ctf:'achievements/trihack.webp'})){
+for(const [gallery,file] of Object.entries({sime:'achievements/sime-darby-2026.webp',workshop:'achievements/cyber-hero.webp',ctf:'achievements/trihack.webp'})){
   const index=exhibits.credentials.findIndex(([src])=>src===file);
   proofTemplate.querySelector('[data-gallery="'+gallery+'"]').innerHTML=thumb('credentials',index);
 }

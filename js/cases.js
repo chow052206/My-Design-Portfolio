@@ -1,6 +1,6 @@
 const work = {
   enclave:{
-    name:'Enclave', meta:'Sime Darby Property Hackathon · Mobile UI & frontend',
+    name:'Enclave', meta:'Sime Darby Property University Hackathon · Mobile UI & frontend',
     body:`<p>A resident spots a broken light on a walk. What do they need to capture before they leave, and how do they know someone has received the report?</p>
     <h3>From a photo to a ticket</h3>
     <p>I designed mobile screens and built React Native components for reporting issues and navigating the neighbourhood. We put the photo first so residents could capture the problem on the spot. They could then pin the location, describe the issue and review it before sending.</p>
